@@ -1,0 +1,78 @@
+{
+  "dataReferencia": "2026-12-16",
+  "destinoFinal": "autoclave",
+  "origemOrganismo": "comercial-bsl1",
+  "placas": [
+    {
+      "dias": 9,
+      "id": "P-01",
+      "inoculoPct": 3,
+      "intensidadeLux": 6000,
+      "luzHoras": 14,
+      "manipulacoes": 1,
+      "meio": "meio mineral em ágar",
+      "nutrientesPct": 70,
+      "organismo": "chlorella",
+      "rotulo": "Sol de chlorella",
+      "tampa": "selada",
+      "temperaturaC": 25
+    },
+    {
+      "dias": 5,
+      "id": "P-02",
+      "inoculoPct": 2,
+      "intensidadeLux": 800,
+      "luzHoras": 2,
+      "manipulacoes": 2,
+      "meio": "ágar com açúcar e malte",
+      "nutrientesPct": 80,
+      "organismo": "levedura",
+      "rotulo": "Pão que vira desenho",
+      "tampa": "selada",
+      "temperaturaC": 28
+    },
+    {
+      "dias": 12,
+      "id": "P-03",
+      "inoculoPct": 8,
+      "intensidadeLux": 1500,
+      "luzHoras": 8,
+      "manipulacoes": 1,
+      "meio": "chá adoçado",
+      "nutrientesPct": 65,
+      "organismo": "scoby",
+      "rotulo": "Véu de kombucha",
+      "tampa": "semiaberta",
+      "temperaturaC": 26
+    },
+    {
+      "dias": 14,
+      "id": "P-04",
+      "inoculoPct": 5,
+      "intensidadeLux": 3500,
+      "luzHoras": 12,
+      "manipulacoes": 0,
+      "meio": "papel filtro úmido",
+      "nutrientesPct": 35,
+      "organismo": "musgo",
+      "rotulo": "Tapete de musgo",
+      "tampa": "selada",
+      "temperaturaC": 20
+    },
+    {
+      "dias": 8,
+      "id": "P-05",
+      "inoculoPct": 4,
+      "intensidadeLux": 300,
+      "luzHoras": 1,
+      "manipulacoes": 1,
+      "meio": "ágar batata-dextrose",
+      "nutrientesPct": 75,
+      "organismo": "micelio",
+      "rotulo": "Rede de shimeji",
+      "tampa": "selada",
+      "temperaturaC": 24
+    }
+  ],
+  "titulo": "Jardim em placas"
+}
