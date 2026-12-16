@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara895
+          ./bin/ara895 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara895 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara895 grafico > /tmp/ara895-grafico.svg
+          diff assets/grafico.svg /tmp/ara895-grafico.svg
+      - name: Cultivo, placa e ética do exemplo
+        run: |
+          ./bin/ara895 cultivo exemplo/cultivo-demo.json
+          ./bin/ara895 placa exemplo/cultivo-demo.json > /tmp/ara895-placa.svg
+          ./bin/ara895 etica exemplo/cultivo-demo.json
