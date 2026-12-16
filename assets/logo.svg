@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Placa de Petri com colônias verdes e douradas sob uma luminária — ARA 895 Bioarte">
+  <rect x="14" y="14" width="212" height="212" rx="22" fill="#cfe3d8"/>
+  <g stroke="#bcd4c6" stroke-width="2">
+    <line x1="14" y1="66" x2="226" y2="66"/><line x1="14" y1="118" x2="226" y2="118"/>
+    <line x1="14" y1="170" x2="226" y2="170"/>
+    <line x1="66" y1="14" x2="66" y2="226"/><line x1="118" y1="14" x2="118" y2="226"/>
+    <line x1="170" y1="14" x2="170" y2="226"/>
+  </g>
+  <!-- luminária de cultivo -->
+  <rect x="52" y="34" width="136" height="13" rx="6" fill="#8a97a0"/>
+  <rect x="62" y="38" width="116" height="5" rx="2.5" fill="#ffe9a8"/>
+  <polygon points="66,47 174,47 196,104 44,104" fill="#ffd66e" fill-opacity="0.30"/>
+  <!-- placa de Petri -->
+  <circle cx="120" cy="146" r="66" fill="#00000022"/>
+  <circle cx="120" cy="141" r="66" fill="#eef3ee" stroke="#9db8ad" stroke-width="4"/>
+  <circle cx="120" cy="141" r="59" fill="#a9cfa4"/>
+  <g fill="#3f9d4e">
+    <circle cx="94" cy="116" r="11" fill-opacity="0.85"/>
+    <circle cx="130" cy="108" r="8" fill-opacity="0.7"/>
+    <circle cx="152" cy="132" r="12" fill-opacity="0.9"/>
+    <circle cx="104" cy="150" r="9" fill-opacity="0.75"/>
+    <circle cx="140" cy="164" r="7" fill-opacity="0.65"/>
+    <circle cx="82" cy="140" r="6" fill-opacity="0.6"/>
+    <circle cx="118" cy="132" r="6" fill-opacity="0.8"/>
+  </g>
+  <g fill="#d9a441">
+    <circle cx="112" cy="102" r="5" fill-opacity="0.9"/>
+    <circle cx="162" cy="156" r="6" fill-opacity="0.85"/>
+    <circle cx="90" cy="168" r="5" fill-opacity="0.8"/>
+  </g>
+  <path d="M 76 108 A 56 56 0 0 1 108 88" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- etiqueta manuscrita -->
+  <rect x="82" y="182" width="76" height="24" rx="3" fill="#fffdf2" stroke="#cbbf9d" transform="rotate(-2 120 194)"/>
+  <text x="120" y="199" text-anchor="middle" font-family="'Segoe Print', 'Comic Sans MS', cursive" font-size="15" fill="#4a4232" transform="rotate(-2 120 194)">ARA 895</text>
+</svg>

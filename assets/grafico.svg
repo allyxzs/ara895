@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Curvas de crescimento das placas da demonstração do ARA 895">
+  <rect width="820" height="460" fill="#f7f2e2"/>
+  <rect x="14" y="14" width="792" height="432" fill="none" stroke="#cbbf9d" stroke-width="2"/>
+  <text x="40" y="52" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#274e4a">ARA 895 · Bioarte</text>
+  <text x="40" y="80" font-family="Georgia, serif" font-size="15.5" fill="#6b6250">Curvas de crescimento de “Jardim em placas” — cobertura da placa por dia</text>
+  <line x1="64" y1="392.0" x2="610" y2="392.0" stroke="#d8cfb4" stroke-width="1"/>
+  <text x="56" y="396.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b6250">0%</text>
+  <line x1="64" y1="320.0" x2="610" y2="320.0" stroke="#d8cfb4" stroke-width="1"/>
+  <text x="56" y="324.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b6250">25%</text>
+  <line x1="64" y1="248.0" x2="610" y2="248.0" stroke="#d8cfb4" stroke-width="1"/>
+  <text x="56" y="252.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b6250">50%</text>
+  <line x1="64" y1="176.0" x2="610" y2="176.0" stroke="#d8cfb4" stroke-width="1"/>
+  <text x="56" y="180.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b6250">75%</text>
+  <line x1="64" y1="104.0" x2="610" y2="104.0" stroke="#d8cfb4" stroke-width="1"/>
+  <text x="56" y="108.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b6250">100%</text>
+  <line x1="64.0" y1="392" x2="64.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="64.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">0</text>
+  <line x1="142.0" y1="392" x2="142.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="142.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">2</text>
+  <line x1="220.0" y1="392" x2="220.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="220.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">4</text>
+  <line x1="298.0" y1="392" x2="298.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="298.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">6</text>
+  <line x1="376.0" y1="392" x2="376.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="376.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">8</text>
+  <line x1="454.0" y1="392" x2="454.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="454.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">10</text>
+  <line x1="532.0" y1="392" x2="532.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="532.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">12</text>
+  <line x1="610.0" y1="392" x2="610.0" y2="398" stroke="#6b6250" stroke-width="1.5"/>
+  <text x="610.0" y="414" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6250">14</text>
+  <line x1="64" y1="104" x2="64" y2="392" stroke="#6b6250" stroke-width="1.5"/>
+  <line x1="64" y1="392" x2="610" y2="392" stroke="#6b6250" stroke-width="1.5"/>
+  <polyline points="64.0,383.4 103.0,378.8 142.0,372.1 181.0,362.3 220.0,348.6 259.0,330.2 298.0,306.9 337.0,279.6 376.0,250.3 415.0,221.7" fill="none" stroke="#3f9d4e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="415.0" cy="221.7" r="4.5" fill="#3f9d4e" stroke="#fffdf2" stroke-width="1.5"/>
+  <polyline points="64.0,386.2 103.0,381.0 142.0,371.3 181.0,354.2 220.0,326.9 259.0,288.5" fill="none" stroke="#d9a441" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="259.0" cy="288.5" r="4.5" fill="#d9a441" stroke="#fffdf2" stroke-width="1.5"/>
+  <polyline points="64.0,369.0 103.0,363.8 142.0,357.6 181.0,350.3 220.0,341.7 259.0,331.9 298.0,320.8 337.0,308.4 376.0,295.0 415.0,280.8 454.0,265.9 493.0,250.9 532.0,236.1" fill="none" stroke="#c97b4a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="532.0" cy="236.1" r="4.5" fill="#c97b4a" stroke="#fffdf2" stroke-width="1.5"/>
+  <polyline points="64.0,377.6 103.0,375.9 142.0,374.1 181.0,372.0 220.0,369.7 259.0,367.2 298.0,364.4 337.0,361.4 376.0,358.1 415.0,354.5 454.0,350.6 493.0,346.3 532.0,341.7 571.0,336.8 610.0,331.5" fill="none" stroke="#6a8f3c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="610.0" cy="331.5" r="4.5" fill="#6a8f3c" stroke="#fffdf2" stroke-width="1.5"/>
+  <polyline points="64.0,380.5 103.0,375.8 142.0,369.5 181.0,361.0 220.0,349.8 259.0,335.5 298.0,318.0 337.0,297.5 376.0,274.6" fill="none" stroke="#e0cfa3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="376.0" cy="274.6" r="4.5" fill="#e0cfa3" stroke="#fffdf2" stroke-width="1.5"/>
+  <circle cx="644" cy="112" r="13" fill="#80b980" stroke="#3f9d4e" stroke-width="2.5"/>
+  <text x="666" y="110" font-family="Georgia, serif" font-size="13.5" fill="#274e4a">P-01 Sol de chlorella</text>
+  <text x="666" y="127" font-family="monospace" font-size="11" fill="#6b6250">59,1% em 9 dias</text>
+  <circle cx="644" cy="164" r="13" fill="#e8cf9e" stroke="#d9a441" stroke-width="2.5"/>
+  <text x="666" y="162" font-family="Georgia, serif" font-size="13.5" fill="#274e4a">P-02 Pão que vira desenho</text>
+  <text x="666" y="179" font-family="monospace" font-size="11" fill="#6b6250">35,9% em 5 dias</text>
+  <circle cx="644" cy="216" r="13" fill="#daa985" stroke="#c97b4a" stroke-width="2.5"/>
+  <text x="666" y="214" font-family="Georgia, serif" font-size="13.5" fill="#274e4a">P-03 Véu de kombucha</text>
+  <text x="666" y="231" font-family="monospace" font-size="11" fill="#6b6250">54,1% em 12 dias</text>
+  <circle cx="644" cy="268" r="13" fill="#d2d5b3" stroke="#6a8f3c" stroke-width="2.5"/>
+  <text x="666" y="266" font-family="Georgia, serif" font-size="13.5" fill="#274e4a">P-04 Tapete de musgo</text>
+  <text x="666" y="283" font-family="monospace" font-size="11" fill="#6b6250">21,0% em 14 dias</text>
+  <circle cx="644" cy="320" r="13" fill="#eadec1" stroke="#e0cfa3" stroke-width="2.5"/>
+  <text x="666" y="318" font-family="Georgia, serif" font-size="13.5" fill="#274e4a">P-05 Rede de shimeji</text>
+  <text x="666" y="335" font-family="monospace" font-size="11" fill="#6b6250">40,8% em 8 dias</text>
+  <text x="337.0" y="436" text-anchor="middle" font-family="monospace" font-size="12" fill="#6b6250">dias de cultivo</text>
+</svg>
