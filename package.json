@@ -1,0 +1,15 @@
+{
+  "name": "ara895-bioarte",
+  "version": "1.0.0",
+  "description": "Bioarte local: cultivo simulado de organismos BSL-1 em placas de Petri, crescimento por luz/nutrientes/temperatura, placa SVG e ética/biossegurança básica, sem nuvem.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
